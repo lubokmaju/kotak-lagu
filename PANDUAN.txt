@@ -1,0 +1,32 @@
+KOTAK LAGU - cara pasang di tablet, iPad, PC dan jadikan APK
+
+LANGKAH 1: LETAK DI INTERNET (sekali sahaja)
+Folder ini perlu ada alamat https supaya boleh dipasang dan boleh guna mic serta MIDI.
+Contoh tempat percuma: GitHub Pages, Netlify, Cloudflare Pages.
+Muat naik SEMUA fail dalam folder ini. Pastikan index.html berada di folder paling atas.
+Contoh alamat: https://namakau.github.io/kotak-lagu/
+
+LANGKAH 2: PASANG
+Tablet/fon Android : buka alamat dalam Chrome > tekan "Pasang app".
+iPad/iPhone        : buka dalam Safari > butang Kongsi > Add to Home Screen.
+Windows/Mac        : buka dalam Chrome atau Edge > ikon pasang di bar alamat.
+Lepas dibuka sekali dengan internet, app boleh jalan tanpa internet.
+
+LANGKAH 3: KALAU NAK FAIL APK
+1. Buka https://www.pwabuilder.com dan masukkan alamat dari Langkah 1.
+2. Pilih pakej Android dan muat turun zip. Dalamnya ada .apk (untuk pasang terus)
+   dan .aab (untuk Google Play).
+3. Salin .apk ke tablet dan buka untuk pasang. Simpan fail kunci (signing key) elok-elok,
+   sebab ia diperlukan untuk kemas kini nanti.
+4. Kalau bar alamat masih nampak dalam app: ambil assetlinks.json dari zip tadi dan letak di
+   https://domain-kau/.well-known/assetlinks.json (mesti di akar domain, bukan dalam subfolder).
+
+APA YANG JALAN DI MANA
+                     Rakam mic   Keyboard MIDI
+Android (Chrome/APK)    Ya           Ya
+Windows/Mac (Chrome)    Ya           Ya
+iPad/iPhone             Ya           Tidak dalam Safari. Cuba app percuma "Web MIDI Browser"
+                                     dari App Store, atau rakam bunyi keyboard melalui mic/line in.
+
+Lagu disimpan dalam peranti itu sahaja. Untuk pindah ke peranti lain:
+Simpan > Fail projek, kemudian di peranti lain Lagu saya > Buka fail projek.
